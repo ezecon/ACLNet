@@ -171,6 +171,6 @@ This project is intended for academic and research purposes. It is not a clinica
 
 ## Author
 
-**Econozzaman (ezecon)**
+**Md. Econozzaman (ezecon)**
 
 GitHub: https://github.com/ezecon
