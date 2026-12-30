@@ -12,8 +12,8 @@ The repository includes experiments with neural-network baselines, convolutional
 | `XAI.mp4` | Explainability visualization video. |
 | `XAI_gradcam_sagittal.mp4` | Grad-CAM explainability visualization for sagittal MRI slices. |
 | `output_data/gradcam_images_1.webp` | Original Grad-CAM image showing broad activation over the femoral articular region. |
-| `acl_xai_assets/gradcam_image_2.webp` | Original Grad-CAM image showing a more focal response near the central joint region. |
-| `acl_xai_assets/gradcam_image_3.webp` | Original Grad-CAM image showing a localized activation region within the displayed slice. |
+| `output_data/gradcam_image_2.webp` | Original Grad-CAM image showing a more focal response near the central joint region. |
+| `output_data/gradcam_image_3.webp` | Original Grad-CAM image showing a localized activation region within the displayed slice. |
 
 ## Research Scope
 
